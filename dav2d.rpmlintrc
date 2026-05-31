@@ -1,0 +1,4 @@
+# false positive, packages have correct Requires.
+addFilter("E: no-library-dependency-for")
+# false positive, package does not need locales-doc dependency
+addFilter("no-dependency-on locales-doc")
